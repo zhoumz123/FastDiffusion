@@ -1,0 +1,40 @@
+# Build artifacts
+build/
+*.o
+*.so
+*.a
+*.dylib
+*.dll
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models and weights
+*.safetensors
+*.bin
+*.ckpt
+*.pth
+
+# Logs
+*.log
